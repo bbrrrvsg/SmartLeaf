@@ -1,0 +1,6 @@
+rootProject.name = 'SmartLeaf'
+include 'common'
+include 'discovery'
+include 'gateway'
+include 'plant'
+include 'ai'

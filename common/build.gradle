@@ -1,0 +1,6 @@
+dependencies {
+    // 공통으로 쓸 JSON 처리 및 유틸리티
+    implementation 'org.springframework.boot:spring-boot-starter-json'
+}
+bootJar { enabled = false } // 실행 파일이 아니므로 설정
+jar { enabled = true }

@@ -1,0 +1,7 @@
+dependencies {
+    //implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-client'
+    implementation 'org.springframework.cloud:spring-cloud-starter-openfeign' // AI 서버 호출용
+    //runtimeOnly 'com.mysql:mysql-connector-j' // MySQL 연결 [cite: 44]
+}

@@ -1,0 +1,13 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: discovery-server
+
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    register-with-eureka: false # 본인은 등록 안 함
+    fetch-registry: false # 다른 목록 가져올 필요 없음
